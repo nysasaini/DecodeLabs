@@ -1,0 +1,76 @@
+# ==========================================
+# Recommendation System
+# Project 3 - DecodeLabs
+# ==========================================
+
+# Dictionary containing recommendations
+recommendations = {
+    "movies": [
+        "Interstellar",
+        "The Dark Knight",
+        "Inception",
+        "John Wick",
+        "Avengers: Endgame"
+    ],
+
+    "books": [
+        "Atomic Habits",
+        "Deep Work",
+        "The Alchemist",
+        "Rich Dad Poor Dad",
+        "The Psychology of Money"
+    ],
+
+    "music": [
+        "Shape of You",
+        "Perfect",
+        "Blinding Lights",
+        "Levitating",
+        "Closer"
+    ],
+
+    "games": [
+        "Minecraft",
+        "Valorant",
+        "GTA V",
+        "FIFA",
+        "Among Us"
+    ],
+
+    "programming": [
+        "Python",
+        "Machine Learning",
+        "Data Structures",
+        "Web Development",
+        "SQL"
+    ]
+}
+
+print("=" * 50)
+print("      SIMPLE RECOMMENDATION SYSTEM")
+print("=" * 50)
+
+while True:
+
+    print("\nAvailable Categories:")
+    print("1. Movies")
+    print("2. Books")
+    print("3. Music")
+    print("4. Games")
+    print("5. Programming")
+
+    choice = input("\nEnter your interest (or type 'exit'): ").lower()
+
+    if choice == "exit":
+        print("\nThank you for using the Recommendation System!")
+        break
+
+    elif choice in recommendations:
+        print(f"\nRecommended {choice.title()}:")
+
+        for item in recommendations[choice]:
+            print("✔", item)
+
+    else:
+        print("\nSorry! No recommendations found.")
+        print("Please choose from the available categories.")
